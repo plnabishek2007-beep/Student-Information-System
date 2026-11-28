@@ -23,7 +23,7 @@ public class SecurityConfig {
     SecurityFilterChain security(HttpSecurity http) throws Exception {
         http.csrf(csrf -> csrf.disable()).cors(Customizer.withDefaults())
             .authorizeHttpRequests(auth -> auth
-                .requestMatchers("/h2-console/**", "/api/auth/**").permitAll()
+                .requestMatchers("/", "/h2-console/**", "/api/auth/**").permitAll()
                 .anyRequest().authenticated())
             .httpBasic(Customizer.withDefaults());
         http.headers(headers -> headers.frameOptions(frame -> frame.disable()));

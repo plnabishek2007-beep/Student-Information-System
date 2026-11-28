@@ -33,6 +33,8 @@ Frontend: http://localhost:5173
 Backend: http://localhost:8080  
 H2 console: http://localhost:8080/h2-console
 
+Open the frontend URL for the website. Visiting `http://localhost:8080/` now redirects to the frontend; do not use the backend port as a browser UI.
+
 ```bat
 start-all.bat
 ```
